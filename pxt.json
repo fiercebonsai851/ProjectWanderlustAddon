@@ -1,0 +1,25 @@
+{
+    "name": "ProjectWanderlust",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "minecraft": "*",
+        "itemutils": "*",
+        "vectormath": "*"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "1.0.28",
+        "targetId": "bedrock"
+    },
+    "supportedTargets": [
+        "bedrock"
+    ]
+}
